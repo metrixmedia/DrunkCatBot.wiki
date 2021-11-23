@@ -1,6 +1,6 @@
 # Welcome to the DrunkCatBot wiki!
 
-## We're glad you choose us as a Discord Bot ! (If you haven't added us yet : [Add to my Discord Server](https://discord.com/oauth2/authorize?client_id=735564887056580640&scope=bot&permissions=8)). Please, take some time to read the Wiki to understand how the bot works. This is an open-souce project, you can use the code to create your own bot.
+> We're glad you choose us as a Discord Bot ! (If you haven't added us yet : [Add to my Discord Server](https://discord.com/oauth2/authorize?client_id=735564887056580640&scope=bot&permissions=8)). Please, take some time to read the Wiki to understand how the bot works. This is an open-souce project, you can use the code to create your own bot.
 
 <p align="center">
     <img src="https://ftp.hugofnm.fr/Photos/DrunkCat.png" width="200x200" alt="DrunkCatBot" />
