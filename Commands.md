@@ -1,4 +1,4 @@
-# How to use the Music commands ?
+# How to use the **Music** commands ?
 
 ## Play
 > &p or &play `search tags or url`
