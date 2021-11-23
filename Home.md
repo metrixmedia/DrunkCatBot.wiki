@@ -22,3 +22,5 @@
 - :cloud: Repl.it (not supported anymore)
 
 ***
+
+Short invite link : [https://link.hugofnm.fr/drunkcat](https://link.hugofnm.fr/drunkcat)
